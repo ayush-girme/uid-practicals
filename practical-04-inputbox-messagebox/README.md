@@ -1,0 +1,12 @@
+# Practical 4: Input box and message box
+
+**Status:** Pending. The code goes here once this practical has run in the lab.
+
+## Aim
+To study and use input box and message box in C# .NET (Windows Forms).
+
+## How to run
+To be added with the code.
+
+## Expected output
+To be added with the code.
