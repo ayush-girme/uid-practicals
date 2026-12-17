@@ -6,7 +6,7 @@ My C# .NET lab practicals for User Interface Design, one folder per practical. E
 
 | No. | Practical | Status |
 |-----|-----------|--------|
-| 1 | [Practical 1 (title to add)](practical-01/) | Pending |
+| 1 | [Observe the visual .NET IDE layout, and create, save and open a project](practical-01-dotnet-ide-create-save-open-project/) | Done |
 | 2 | [Write, test and debug at least 5 loop, array and operator based C# programs](practical-02-loops-arrays-operators/) | Done |
 | 3 | [Forms with properties, methods and events](practical-03-forms-properties-methods-events/) | Pending |
 | 4 | [Input box and message box](practical-04-inputbox-messagebox/) | Pending |
@@ -21,7 +21,7 @@ My C# .NET lab practicals for User Interface Design, one folder per practical. E
 | 13 | [Data reports](practical-13-data-reports/) | Pending |
 | 14 | [A small ASP.NET web app, with debugging](practical-14-aspnet-web-app-debugging/) | Pending |
 
-**Done:** 1 of 14 pushed. Practical 1's code and title are still to be added.
+**Done:** 2 of 14 pushed.
 
 ## Tools
 - Microsoft Visual Studio (.NET Framework)
